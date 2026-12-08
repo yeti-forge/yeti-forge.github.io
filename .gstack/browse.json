@@ -1,0 +1,9 @@
+{
+  "pid": 1457595,
+  "port": 47119,
+  "token": "38dd4aa6-aef7-4820-b051-9d275b6c4feb",
+  "startedAt": "2026-12-08T08:01:19.748Z",
+  "serverPath": "/home/smr/.claude/skills/gstack/browse/src/server.ts",
+  "mode": "launched",
+  "configHash": "303a7eeccc03078b"
+}
